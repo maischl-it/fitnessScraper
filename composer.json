@@ -1,0 +1,11 @@
+{
+  "name": "fitness/scraper",
+  "description": "AI Fitness studio occupancy scraper and dashboard",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

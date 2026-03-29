@@ -1,0 +1,17 @@
+{
+  "name": "Fitness Scraper PHP",
+  "image": "mcr.microsoft.com/devcontainers/php:1-8.3-bullseye",
+  "forwardPorts": [8080],
+  "postCreateCommand": "composer install --no-interaction 2>/dev/null; echo 'Ready!'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "xdebug.php-debug"
+      ],
+      "settings": {
+        "php.validate.executablePath": "/usr/local/bin/php"
+      }
+    }
+  }
+}
